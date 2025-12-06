@@ -1,20 +1,18 @@
-# CHARACTERISTICS OF PN JUNCTION DIODE
+# CHARACTERISTICS OF ZENER DIODE
 
 ## AIM: 
 
- To plot the V-I characteristics of PN junction diode. 
+ To plot the V-I characteristics of ZENER diode. 
 
  
 ## APPARATUS REQUIRED
 
-<img width="995" height="307" alt="image" src="https://github.com/user-attachments/assets/96086095-1c79-4eb9-8497-84ac4555b927" />
-
+<img width="1000" height="310" alt="image" src="https://github.com/user-attachments/assets/257bc402-0d33-422e-a6ba-c74aaa74e733" />
 
 
 ## THEORY
-## PN JUNCTION DIODE
-A diode is a PN junction formed by a layer of P type and layer of N type Semiconductors. Diode does not conduct. But there will be a leakage current due to minority carrier. Once formed the free electrons in the N region diffuse across the junction and combine with holes in P region and so a depletion Layer is developed. The depletion layer consists of ions, which acts like a barrier for diffusion of charged beyond a certain limit. The difference of potential across the depletion layer is called the barrier potential. At 2.5degree the barrier potential is approximately equal 0.7v for silicon diode and 0.3v for germanium diode. When the junction is forward bias, the majority carrier acquired sufficient energy to overcome the barrier and the diode conducts. When the  junction  is  reverse-biased  the  depletion  layer  widens  and  the  barrier  potential increases.
-
+## ZENER DIODE
+The diodes, which are designed to operate in the breakdown region, are called the Zener diode. The other name is AVALANCHE diode. There are two types of breakdown in these diodes they are Avalanche and Zener breakdown. In avalanche breakdown the, conduction in reverse bias is due to avalanche multiplication of charge carrier. In Zener diode is breakdown is due to direct rupture of covalent bonds because of strong electric field. The actual intensity of the electric field strength that produces Zener breakdown voltage. Avalanche breakdowns will have higher breakdown voltages from several volts to several hundred volts.
 ## CIRCUIT DIAGRAM: 
 ## FORWARD BIAS:
 
@@ -26,20 +24,18 @@ A diode is a PN junction formed by a layer of P type and layer of N type Semicon
 ## FORWARD BIAS 
 1. The connections are made as per the circuit diagram.
 2. The power supply Current Overload is kept at maximum and then switched on.
-3. Changing the Volt knob of RPS, increase the applied voltage from 0 V to  0.1 V in voltmeter and tabulate under V<sub>f</sub>.
-4. Note down the ammeter reading in Milliamp range as I<sub>f</sub>.
-5. Vary the RPS, and change the voltmeter reading in steps of 0.1 V and tabulate the corresponding current reading till 1 V
-6. A graph is drawn between V<sub>f</sub> and I<sub>f</sub>.
-8. Calculate the slope of linear portion of graph to obtain forward resistance. 
+3. The forward voltage V<sub>f</sub> is increased in small steps and readings are tabulated. 
+4. A graph is drawn between V<sub>f</sub> and I<sub>f</sub>.
+5. The slope of linear portion of graph gives forward resistance and Q point is located. 
 
 ## REVERSE BIAS 
 1. The connections are made as per the circuit diagram.
-2. The power supply is switched on and supply voltage is gradually increased and observe the point where current starts increasing rapidly, note down the voltage as "Breakdown voltage" and the corresponding Current reading.
-3. Now to draw reverse bias characteristics, change ammeter to lower range, less than " breakdown current"
-4. Vary the voltage in steps of 1 V in voltmeter (V<sub>r</sub>) and note down the corresponding current in ammeter (I<sub>r</sub>).
-5. Do not vary the voltage above the breakdown voltage.
-6. Graph is drawn between V<sub>r</sub> and I<sub>r</sub>
-7. The reverse conduction region is extended to meet x-axis at a point. The value at this point is V<sub>BO. 
+2. Multimeter current ranges are used to measure the reverse current.
+3. The power supply is switched on and supply voltage is gradually increased.
+4. As the reverse bias voltage reaches the breakdown voltage the current through the diode increases rapidly.
+5. The breakdown voltage is noted before the breakdown and connection is changed such that lower range ammeter is included in the circuit.
+6. Graph is drawn between V<sub>r</sub> and I<sub>r</sub>.
+7. The reverse conduction region is extended to meet at a point. The value at this point is V<sub>rb</sub>. 
 
 ## FORMULA USED
 
@@ -53,7 +49,5 @@ A diode is a PN junction formed by a layer of P type and layer of N type Semicon
 
 ## GRAPH:
 
- ## RESULTS:
- 1. Forward resistance of PN diode     = --------------------
- 2. Reverse resistance   of PN diode   = --------------------
- 3. Cut in Voltage of PN diode         = -------------------
+ ## RESULT:
+ Thus the Zener diode characteristics were studied.
